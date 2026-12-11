@@ -1610,7 +1610,7 @@ Platform Engineer who automates the boring bits so there’s more time for the i
 
 <a href="https://www.credly.com/badges/ef46f0a2-ea32-41a1-aa0b-4907c417ae04">
 
-<img src="https://images.credly.com/images/cd038261-9d1c-4792-bc62-3a3b5bda175c/blob" width="120" height="120">
+<img src="https://images.credly.com/images/d98ebbc2-1e29-408e-b6c2-07d3116cd10f/blob" width="120" height="120">
 
 <br>
 

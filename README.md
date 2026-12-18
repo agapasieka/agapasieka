@@ -32,11 +32,11 @@ Platform Engineer who automates the boring bits so there’s more time for the i
 
 <a href="https://www.credly.com/badges/5ca846fe-fcdb-4cd8-956a-e2ba98408f5b">
 
-<img src="https://images.credly.com/images/3c923d13-42da-4765-995d-59f3030e042a/blob" width="120" height="120">
+<img src="https://images.credly.com/images/2cbe3a92-3a2b-45df-aeab-be58097fdf5f/blob" width="120" height="120">
 
 <br>
 
-<b>Create Your First Gemini Enterprise Application</b>
+<b>Create Your First Gemini Application</b>
 
 <br>
 
